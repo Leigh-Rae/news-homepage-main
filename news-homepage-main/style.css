@@ -1,0 +1,138 @@
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: hsl(236, 13%, 42%);
+}
+
+.goal1 {
+    display: flex;
+    margin-top: 4%;
+    margin-left: 5%;
+    margin-bottom: 5%;
+    margin-right: 5%;
+}
+.goal1 img{
+    width: 100%;
+    object-fit: cover;
+}
+
+#new{
+    color:  hsl(35, 77%, 62%);
+}
+#box {
+    background-color: hsl(240, 100%, 5%);
+    color:hsl(36, 100%, 99%) ;
+    width: 360px;
+    padding-bottom: 5%;
+    padding-left: 1%;
+    padding-right: 1%;
+    margin-left: 5%;
+   flex-shrink: 0;
+
+
+}
+
+.goal2 {
+    display: flex;
+    align-items: flex-start;
+}
+.goal2 h2{
+    flex: 1;
+    font-size: 3rem;
+    line-height: 1.1;
+}
+.goal2-right{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.read-more {
+    background-color:hsl(5, 85%, 63%);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    width: fit-content;
+}
+
+#web{
+    font: size 600px;
+}
+.Box2 {
+    display: flex;
+    gap: 2rem;
+    margin-top: 4rem;
+}
+.b1{ 
+display: flex;
+gap: 1.5rem;
+flex: 1;
+    
+}
+.b2{
+    display: flex;
+    gap: 1.5rem;
+    flex: 1;
+}
+.b3{
+    display: flex;
+    gap: 1.5rem;
+    flex: 1;
+}
+.b1-img img{
+    width: 100px;
+    height: 130px;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+.b2-img img{
+     width: 100px;
+    height: 130;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+.b3-img img{
+     width: 100px;
+    height: 130;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+.b1 h3, .b2 h3, .b3 h3 { 
+    color:  hsl(240, 100%, 5%) ;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    line-height: 1;
+}
+.b1 h4, .b2 h4, .b3 h4 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+}
+.b1 p, .b2 p, .b3 p {
+    margin: 0;
+    font-size: 0.9rem;
+    color:hsl(236, 13%, 42%) ;
+    line-height: 1.6;
+}
+.b1 h1, .b2 h1, .b3 h1 {
+    color:hsl(5, 85%, 63%);
+}
+
+
+
